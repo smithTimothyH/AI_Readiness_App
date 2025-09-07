@@ -1,0 +1,32 @@
+[
+  {"framework":"NIST AI RMF","ref":"Govern","title":"Govern function — outcomes & actions"},
+  {"framework":"NIST AI RMF","ref":"Map","title":"Map function — outcomes & actions"},
+  {"framework":"NIST AI RMF","ref":"Measure","title":"Measure function — outcomes & actions"},
+  {"framework":"NIST AI RMF","ref":"Manage","title":"Manage function — outcomes & actions"},
+
+  {"framework":"NIST Privacy Framework","ref":"CT.DP-P1","title":"Data minimization"},
+  {"framework":"NIST Privacy Framework","ref":"CT.DP-P2","title":"De-/pseudonymization"},
+  {"framework":"NIST Privacy Framework","ref":"CT.DP-P3","title":"Consent management"},
+  {"framework":"NIST Privacy Framework","ref":"CT.DP-P4","title":"Data subject rights"},
+
+  {"framework":"NIST CSF v1.1","ref":"PR.AC-1","title":"Access control — identities & credentials"},
+  {"framework":"NIST CSF v1.1","ref":"PR.DS","title":"Data security"},
+  {"framework":"NIST CSF v1.1","ref":"DE.CM","title":"Security continuous monitoring"},
+  {"framework":"NIST CSF v1.1","ref":"ID.SC","title":"Supply chain risk management"},
+
+  {"framework":"ISO/IEC 27001:2022","ref":"A.5.15","title":"Access control"},
+  {"framework":"ISO/IEC 27001:2022","ref":"A.5.17","title":"Privileged access rights"},
+  {"framework":"ISO/IEC 27001:2022","ref":"A.8.24","title":"Use of cryptography"},
+  {"framework":"ISO/IEC 27001:2022","ref":"A.8.25","title":"Secure development life cycle"},
+  {"framework":"ISO/IEC 27001:2022","ref":"A.8.28","title":"Secure coding"},
+  {"framework":"ISO/IEC 27001:2022","ref":"A.8.29","title":"Security testing and validation"},
+  {"framework":"ISO/IEC 27001:2022","ref":"A.8.8","title":"Management of technical vulnerabilities"},
+
+  {"framework":"EU AI Act","ref":"Art.9","title":"Risk management system"},
+  {"framework":"EU AI Act","ref":"Art.10","title":"Data and data governance"},
+  {"framework":"EU AI Act","ref":"Art.12","title":"Record-keeping"},
+  {"framework":"EU AI Act","ref":"Art.14","title":"Human oversight"},
+  {"framework":"EU AI Act","ref":"Art.15","title":"Accuracy, robustness and cybersecurity"},
+  {"framework":"EU AI Act","ref":"Art.28","title":"Obligations of providers in the supply chain"},
+  {"framework":"EU AI Act","ref":"Art.61","title":"Post-market monitoring"}
+]

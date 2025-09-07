@@ -1,0 +1,37 @@
+[
+  {"itemCode":"GOV-1","refs":[{"framework":"NIST AI RMF","ref":"Govern"}]},
+  {"itemCode":"GOV-2","refs":[{"framework":"NIST AI RMF","ref":"Govern"}]},
+  {"itemCode":"GOV-3","refs":[{"framework":"NIST AI RMF","ref":"Govern"},{"framework":"EU AI Act","ref":"Art.9"}]},
+  {"itemCode":"GOV-4","refs":[{"framework":"NIST AI RMF","ref":"Govern"}]},
+  {"itemCode":"GOV-5","refs":[{"framework":"NIST AI RMF","ref":"Manage"},{"framework":"EU AI Act","ref":"Art.14"}]},
+
+  {"itemCode":"MAP-1","refs":[{"framework":"NIST AI RMF","ref":"Map"}]},
+  {"itemCode":"MAP-2","refs":[{"framework":"NIST AI RMF","ref":"Map"}]},
+  {"itemCode":"MAP-3","refs":[{"framework":"NIST AI RMF","ref":"Map"},{"framework":"EU AI Act","ref":"Art.10"}]},
+  {"itemCode":"MAP-4","refs":[{"framework":"NIST CSF v1.1","ref":"ID.SC"}]},
+  {"itemCode":"MAP-5","refs":[{"framework":"NIST AI RMF","ref":"Map"}]},
+
+  {"itemCode":"MEA-1","refs":[{"framework":"NIST AI RMF","ref":"Measure"},{"framework":"EU AI Act","ref":"Art.15"}]},
+  {"itemCode":"MEA-2","refs":[{"framework":"NIST AI RMF","ref":"Measure"}]},
+  {"itemCode":"MEA-3","refs":[{"framework":"NIST AI RMF","ref":"Measure"}]},
+  {"itemCode":"MEA-4","refs":[{"framework":"NIST AI RMF","ref":"Measure"},{"framework":"EU AI Act","ref":"Art.15"}]},
+  {"itemCode":"MEA-5","refs":[{"framework":"NIST AI RMF","ref":"Manage"},{"framework":"EU AI Act","ref":"Art.12"}]},
+
+  {"itemCode":"MAN-1","refs":[{"framework":"NIST AI RMF","ref":"Manage"}]},
+  {"itemCode":"MAN-2","refs":[{"framework":"NIST AI RMF","ref":"Manage"},{"framework":"EU AI Act","ref":"Art.61"}]},
+  {"itemCode":"MAN-3","refs":[{"framework":"NIST CSF v1.1","ref":"DE.CM"},{"framework":"NIST AI RMF","ref":"Manage"}]},
+  {"itemCode":"MAN-4","refs":[{"framework":"NIST AI RMF","ref":"Manage"}]},
+  {"itemCode":"MAN-5","refs":[{"framework":"NIST AI RMF","ref":"Manage"}]},
+
+  {"itemCode":"PRIV-1","refs":[{"framework":"NIST Privacy Framework","ref":"CT.DP-P1"},{"framework":"EU AI Act","ref":"Art.10"}]},
+  {"itemCode":"PRIV-2","refs":[{"framework":"NIST Privacy Framework","ref":"CT.DP-P2"}]},
+  {"itemCode":"PRIV-3","refs":[{"framework":"NIST Privacy Framework","ref":"CT.DP-P3"}]},
+  {"itemCode":"PRIV-4","refs":[{"framework":"NIST Privacy Framework","ref":"CT.DP-P4"}]},
+
+  {"itemCode":"SEC-1","refs":[{"framework":"NIST CSF v1.1","ref":"PR.AC-1"},{"framework":"ISO/IEC 27001:2022","ref":"A.5.15"},{"framework":"ISO/IEC 27001:2022","ref":"A.5.17"},{"framework":"EU AI Act","ref":"Art.15"}]},
+  {"itemCode":"SEC-2","refs":[{"framework":"NIST CSF v1.1","ref":"PR.DS"},{"framework":"ISO/IEC 27001:2022","ref":"A.8.24"},{"framework":"EU AI Act","ref":"Art.15"}]},
+  {"itemCode":"SEC-3","refs":[{"framework":"NIST CSF v1.1","ref":"PR.IP"},{"framework":"ISO/IEC 27001:2022","ref":"A.8.25"},{"framework":"ISO/IEC 27001:2022","ref":"A.8.28"}]},
+  {"itemCode":"SEC-4","refs":[{"framework":"NIST CSF v1.1","ref":"ID.SC"},{"framework":"ISO/IEC 27001:2022","ref":"A.5.19"},{"framework":"ISO/IEC 27001:2022","ref":"A.5.20"},{"framework":"EU AI Act","ref":"Art.28"}]},
+  {"itemCode":"SEC-5","refs":[{"framework":"NIST CSF v1.1","ref":"DE.CM"},{"framework":"ISO/IEC 27001:2022","ref":"A.8.8"},{"framework":"ISO/IEC 27001:2022","ref":"A.8.29"}]},
+  {"itemCode":"SEC-6","refs":[{"framework":"NIST AI RMF","ref":"Manage"},{"framework":"ISO/IEC 27001:2022","ref":"A.8.29"},{"framework":"EU AI Act","ref":"Art.15"}]}
+]

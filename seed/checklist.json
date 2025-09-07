@@ -1,0 +1,37 @@
+[
+  {"category":"Govern","code":"GOV-1","item":"AI System Inventory","description":"Is every AI system/use-case registered in the inventory?","sources":["NIST AI RMF — Govern (outcomes)"]},
+  {"category":"Govern","code":"GOV-2","item":"Ownership & Responsibility","description":"Has an accountable owner been assigned for each system?","sources":["NIST AI RMF — Govern (outcomes)"]},
+  {"category":"Govern","code":"GOV-3","item":"Risk Classification","description":"Has the AI system been classified as high/medium/low risk?","sources":["NIST AI RMF — Govern/Map","EU AI Act Art.9"]},
+  {"category":"Govern","code":"GOV-4","item":"Policies & Procedures","description":"Are governance policies for AI documented and approved?","sources":["NIST AI RMF — Govern (outcomes)"]},
+  {"category":"Govern","code":"GOV-5","item":"Human Oversight","description":"Are humans designated to monitor and override decisions?","sources":["NIST AI RMF — Manage (outcomes)","EU AI Act Art.14"]},
+
+  {"category":"Map","code":"MAP-1","item":"Purpose & Objectives","description":"Is the intended purpose of the AI system clearly documented?","sources":["NIST AI RMF — Map (outcomes)"]},
+  {"category":"Map","code":"MAP-2","item":"Stakeholder Impact Analysis","description":"Have impacts on users/customers/employees been assessed?","sources":["NIST AI RMF — Map (outcomes)"]},
+  {"category":"Map","code":"MAP-3","item":"Data Sources","description":"Are training and operational datasets documented (origin, quality, usage)?","sources":["NIST AI RMF — Map (outcomes)","EU AI Act Art.10"]},
+  {"category":"Map","code":"MAP-4","item":"Third-Party Dependencies","description":"Are external APIs/models/vendors tracked and assessed?","sources":["NIST CSF ID.SC"]},
+  {"category":"Map","code":"MAP-5","item":"Legal & Regulatory Fit","description":"Have applicable laws/regulations been identified?","sources":["NIST AI RMF — Map (outcomes)"]},
+
+  {"category":"Measure","code":"MEA-1","item":"Accuracy & Performance Metrics","description":"Are performance benchmarks defined and tested?","sources":["NIST AI RMF — Measure (outcomes)","EU AI Act Art.15"]},
+  {"category":"Measure","code":"MEA-2","item":"Bias & Fairness Testing","description":"Has the system been tested for bias across key groups?","sources":["NIST AI RMF — Measure (outcomes)"]},
+  {"category":"Measure","code":"MEA-3","item":"Explainability","description":"Can outputs be explained to non-technical stakeholders?","sources":["NIST AI RMF — Measure (outcomes)"]},
+  {"category":"Measure","code":"MEA-4","item":"Robustness & Stress Testing","description":"Has the system been tested against edge cases/adversarial inputs?","sources":["NIST AI RMF — Measure (outcomes)","EU AI Act Art.15"]},
+  {"category":"Measure","code":"MEA-5","item":"Audit Trail Logging","description":"Are inputs/outputs/decisions logged for review?","sources":["NIST AI RMF — Measure/Manage (outcomes)","EU AI Act Art.12"]},
+
+  {"category":"Manage","code":"MAN-1","item":"Change Management","description":"Are updates to models/systems documented and approved?","sources":["NIST AI RMF — Manage (outcomes)"]},
+  {"category":"Manage","code":"MAN-2","item":"Monitoring in Production","description":"Are outputs regularly reviewed for errors/harmful behavior?","sources":["NIST AI RMF — Manage (outcomes)","EU AI Act Art.61"]},
+  {"category":"Manage","code":"MAN-3","item":"Incident Response Plan","description":"Is there a documented process if the AI system fails/harms?","sources":["NIST CSF Respond (RS)","NIST AI RMF — Manage (outcomes)"]},
+  {"category":"Manage","code":"MAN-4","item":"Retirement Plan","description":"Is there a process to decommission outdated AI responsibly?","sources":["NIST AI RMF — Manage (outcomes)"]},
+  {"category":"Manage","code":"MAN-5","item":"Continuous Improvement","description":"Is the system periodically re-assessed for risk/compliance?","sources":["NIST AI RMF — Manage (outcomes)"]},
+
+  {"category":"Privacy","code":"PRIV-1","item":"Data Minimization","description":"Are personal data collection and retention minimized?","sources":["NIST Privacy Framework CT.DP-P1","GDPR Art.5(1)(c)","EU AI Act Art.10"]},
+  {"category":"Privacy","code":"PRIV-2","item":"De-/Pseudonymization","description":"Is sensitive data de-identified or masked where possible?","sources":["NIST Privacy Framework CT.DP-P2","ISO/IEC 27557","GDPR Recital 26"]},
+  {"category":"Privacy","code":"PRIV-3","item":"Consent Management","description":"Is user consent collected and documented?","sources":["NIST Privacy Framework CT.DP-P3","GDPR Art.7","ISO/IEC 29184"]},
+  {"category":"Privacy","code":"PRIV-4","item":"Data Subject Rights","description":"Can users request delete/correct/export of their data?","sources":["NIST Privacy Framework CT.DP-P4","GDPR Art.12–23"]},
+
+  {"category":"Security","code":"SEC-1","item":"Access Controls","description":"Only authorized users can train/deploy/manage the system.","sources":["NIST CSF PR.AC-1","ISO/IEC 27001:2022 A.5.15","ISO/IEC 27001:2022 A.5.17","EU AI Act Art.15"]},
+  {"category":"Security","code":"SEC-2","item":"Encryption","description":"Data at rest and in transit are encrypted.","sources":["NIST CSF PR.DS","ISO/IEC 27001:2022 A.8.24","EU AI Act Art.15"]},
+  {"category":"Security","code":"SEC-3","item":"Secure Development","description":"Secure coding practices and vuln scans in place.","sources":["NIST CSF PR.IP","ISO/IEC 27001:2022 A.8.25","ISO/IEC 27001:2022 A.8.28","OWASP ASVS"]},
+  {"category":"Security","code":"SEC-4","item":"Third-Party Risk","description":"Vendor/API security & privacy risks assessed.","sources":["NIST CSF ID.SC","ISO/IEC 27001:2022 A.5.19","ISO/IEC 27001:2022 A.5.20","EU AI Act Art.28"]},
+  {"category":"Security","code":"SEC-5","item":"Penetration/Security Testing","description":"AI system included in penetration & security testing.","sources":["NIST CSF DE.CM","ISO/IEC 27001:2022 A.8.8","ISO/IEC 27001:2022 A.8.29","NIST SP 800-53 SA-11"]},
+  {"category":"Security","code":"SEC-6","item":"Adversarial ML Testing","description":"Test for prompt injection, poisoning, jailbreaks.","sources":["NIST AI RMF — Manage (outcomes)","ISO/IEC 27001:2022 A.8.29","EU AI Act Art.15"]}
+]
